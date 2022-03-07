@@ -11,3 +11,21 @@ timothy.conklin|10.0.17.112|172.16.50.2|172.16.150.2|172.16.50.5|172.16.200.10|1
 |nginx,dhcp|Linux Ubuntu|champuser,timothy|Ch@mpl@1n!22(password),password1|
 |traveler|Windows|champuser|Ch@mpl@1n!22|
 
+## Configuring without nmtui
+1. `sudo nano /etc/netplan/00-installer-config.yaml`
+2. Configure like below
+```
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens160:
+      addresses:
+        - 172.16.50.5/29
+      gateway4: 172.16.50.2
+      nameservers:
+          search: [mydomain, otherdomain]
+          addresses: [10.0.17.2, 1.1.1.1]
+```
+
+
