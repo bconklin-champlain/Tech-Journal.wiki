@@ -12,7 +12,7 @@ timothy.conklin|10.0.17.112|172.16.50.2|172.16.150.2|172.16.50.5|172.16.200.10|1
 |-|-|-|-|
 |edge01|Firewall|vyos|Ch@mpl@1n!22|
 |nginx,dhcp|Linux Ubuntu|champuser,timothy|Ch@mpl@1n!22(password),password1|
-|traveler|Windows|champuser|Ch@mpl@1n!22(password)|
+|traveler|Windows|champuser,timothy-adm|Ch@mpl@1n!22(password),password1|
 
 ## Configuring without nmtui
 1. `sudo nano /etc/netplan/00-installer-config.yaml`
