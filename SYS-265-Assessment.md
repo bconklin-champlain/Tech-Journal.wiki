@@ -6,6 +6,8 @@ timothy.conklin|10.0.17.112|172.16.50.2|172.16.150.2|172.16.50.5|172.16.200.10|1
 
 ## Passwords
 > 💡 Note: Passwords are purposfully left insecure for my own speed in real life I would not do this.
+
+
 |System|Type|Username|Password|
 |-|-|-|-|
 |edge01|Firewall|vyos|Ch@mpl@1n!22|
