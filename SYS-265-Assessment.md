@@ -5,11 +5,12 @@ User|"WAN/24 (Different for each)"|DMZ/29|LAN/24|DMZ/29|MGMT/28|DMZ/29|"WAN/24 (
 timothy.conklin|10.0.17.112|172.16.50.2|172.16.150.2|172.16.50.5|172.16.200.10|172.16.50.4|10.0.17.12|DHCP 100-150|172.16.150.5|172.16.150.3|172.16.200.2	|172.16.200.11|1
 
 ## Passwords
+> 💡 Note: Passwords are purposfully left insecure for my own speed in real life I would not do this.
 |System|Type|Username|Password|
 |-|-|-|-|
 |edge01|Firewall|vyos|Ch@mpl@1n!22|
 |nginx,dhcp|Linux Ubuntu|champuser,timothy|Ch@mpl@1n!22(password),password1|
-|traveler|Windows|champuser|Ch@mpl@1n!22|
+|traveler|Windows|champuser|Ch@mpl@1n!22(password)|
 
 ## Configuring without nmtui
 1. `sudo nano /etc/netplan/00-installer-config.yaml`
