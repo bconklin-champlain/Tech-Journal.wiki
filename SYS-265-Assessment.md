@@ -1,0 +1,5 @@
+## IP Assignmnets
+|-|edge01|-|-|nginx|log01|jump|traveler|wks01|dchp|fw-mgmt|-|mgmt01|Section|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+User|"WAN/24 (Different for each)"|DMZ/29|LAN/24|DMZ/29|MGMT/28|DMZ/29|"WAN/24 (Different for each)"|LAN/24|LAN/24|LAN/24|MGMT/28|sec350.local|-|	
+timothy.conklin|10.0.17.112|172.16.50.2|172.16.150.2|172.16.50.5|172.16.200.10|172.16.50.4|10.0.17.12|DHCP 100-150|172.16.150.5|172.16.150.3|172.16.200.2	|172.16.200.11|1
