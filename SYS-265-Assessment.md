@@ -30,5 +30,13 @@ network:
           search: [mydomain, otherdomain]
           addresses: [10.0.17.2, 1.1.1.1]
 ```
-
+## Quick VyOS Port forwarding reminder
+```
+$ configure
+# set nat destination rule 100 description "Would prefer pfSense!"
+# set nat destination rule 100 inbound-interface eth0
+# set nat destination rule 100 protocol tcp
+# set nat destination rule 100 translation address $TARGET_SERVER
+# set nat destination rule 100 translation port $TARGET_PORT
+```
 
