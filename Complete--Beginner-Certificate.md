@@ -18,4 +18,16 @@ Types of Careers
 >💡Consider using grep to find what you are looking for.
 
 # Extra Content: Google Dorking
+### What are Crawlers and how do They Work?
+* **Crawlers attempt to traverse, termed as crawling, every URL and file that they can find.**
+![crawler](https://i.imgur.com/CIM2c6N.png)
+### Search Engine Optimization
+At an abstract view, search engines will “prioritize” those domains that are easier to index. There are many factors in how “optimal” a domain is - resulting in something similar to a point-scoring system.
+* How responsive your website is to the different browser types I.e. Google Chrome, Firefox and Internet Explorer - this includes Mobile phones!
+
+* How easy it is to crawl your website (or if crawling is even allowed ...but we'll come to this later) through the use of "Sitemaps"
+
+* What kind of keywords your website has (i.e. In our examples if the user was to search for a query like “Colours” no domain will be returned - as the search engine has not (yet) crawled a domain that has any keywords to do with “Colours”
+
+
 
