@@ -43,4 +43,10 @@ A websites map in xml format.
 ![sitemap](https://i.imgur.com/L5WqJU4.png)
 ![sitemap_real](https://i.imgur.com/12Yxcn5.png)
 ### What is Google Dorking?
+**Common Terms**
+| Term                                           | Action                                                    |
+|------------------------------------------------|-----------------------------------------------------------|
+| filetype:                                      | Search for a file by its extension (e.g. PDF)             |                                                                                    
+| cache:                                         | View Google's Cached version of a specified URL           |
+| intitle:                                       | The specified phrase MUST appear in the title of the page |
 
