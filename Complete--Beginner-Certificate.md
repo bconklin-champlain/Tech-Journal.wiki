@@ -18,17 +18,23 @@ Types of Careers
 >💡Consider using grep to find what you are looking for.
 
 # Extra Content: Google Dorking
-* [SEO checkup tool](https://web.dev/measure/)
 ### What are Crawlers and how do They Work?
 * **Crawlers attempt to traverse, termed as crawling, every URL and file that they can find.**
 ![crawler](https://i.imgur.com/CIM2c6N.png)
 ### Search Engine Optimization
+* [SEO checkup tool](https://web.dev/measure/)
 At an abstract view, search engines will “prioritize” those domains that are easier to index. There are many factors in how “optimal” a domain is - resulting in something similar to a point-scoring system.
 * How responsive your website is to the different browser types I.e. Google Chrome, Firefox and Internet Explorer - **this includes Mobile phones!**
 
 * How easy it is to crawl your website (or if crawling is even allowed ...but we'll come to this later) through the use of "Sitemaps"
 
 * What kind of keywords your website has (i.e. In our examples if the user was to search for a query like “Colours” no domain will be returned - as the search engine has not (yet) crawled a domain that has any keywords to do with “Colours”
-
+### Robots.txt
+| Keyword    | Function                                                                                                                            |
+|------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| User-agent | Specify the type of "Crawler" that can index your site (the asterisk being a wildcard, allowing **all "User-agents**"                   |
+| Allow      | Specify the directories or file(s) that the "Crawler" **can** index                                                                     |
+| Disallow   | Specify the directories or file(s) that the "Crawler" **cannot** index                                                                  |
+| Sitemap    | Provide a reference to where the sitemap is located (improves SEO as previously discussed, we'll come to sitemaps in the next task) |
 
 
