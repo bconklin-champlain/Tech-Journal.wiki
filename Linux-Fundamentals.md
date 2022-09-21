@@ -59,8 +59,9 @@
 
 ## Maintaining Your System
 ### Automation
-CRON Tabs
-`cron -e`
+* CRON Tabs
+   * `cron -e`
+
 | Value | Description                               |
 |-------|-------------------------------------------|
 | MIN   | What minute to execute at                 |
