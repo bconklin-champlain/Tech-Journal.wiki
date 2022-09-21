@@ -40,3 +40,9 @@
 | /var   | The "/var" directory, with "var" being short for variable data,  is one of the main root folders found on a Linux install. This folder stores data that is frequently accessed or written by services or applications running on the system.                                                                     |
 | /root  | The /root folder is actually the home for the "root" system user. There isn't anything more to this folder other than just understanding that this is the home directory for the "root" user.                                                                                                                    |
 | /tmp   | This is a unique root directory found on a Linux install. Short for "temporary", the /tmp directory is volatile and is used to store data that is only needed to be accessed once or twice. Similar to the memory on your computer, once the computer is restarted, the contents of this folder are cleared out. |
+
+***
+
+### Terminal Text Editors
+* [VIM](https://vim.rtorr.com/)
+* NANO
