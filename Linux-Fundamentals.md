@@ -21,6 +21,9 @@
 | `wget` | Used to download files from the web via HTTP |
 | `scp` | Secure copy a file from host to remote or vice versa|
 | `ps`  | Provide list of current running process' |
+| `kill` | Kill a process |
+| `systemctl` | Systemd Control and Service Manager |
+
 
 
 ***
