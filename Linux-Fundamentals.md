@@ -23,7 +23,7 @@
 | `ps`  | Provide list of current running process' |
 | `kill` | Kill a process |
 | `systemctl` | Systemd Control and Service Manager |
-
+| `dig` | Manually perform the DHCP lookup |
 
 
 ***
