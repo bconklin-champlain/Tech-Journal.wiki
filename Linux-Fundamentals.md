@@ -59,7 +59,7 @@
 
 ## Maintaining Your System
 ### Automation
-* CRON Tabs
+* [CRON Tabs](https://crontab-generator.org/)
    * `cron -e`
 
 | Value | Description                               |
