@@ -29,3 +29,14 @@
 | `&&`                | This operator allows you to combine multiple commands together in one line of your terminal.                                                      |
 | `>`                 | This operator is a redirector - meaning that we can take the output from a command (such as using cat to output a file) and direct it elsewhere.  |
 | `>>`                |  This operator does the same function of the `>` operator but appends the output rather than replacing (meaning nothing is overwritten).            |
+
+***
+
+>💡 Common Directories
+
+| Directory | Description |
+|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| /etc   | The etc folder (short for etcetera) is a commonplace location to store system files that are used by your operating system.                                                                                                                                                                                      |
+| /var   | The "/var" directory, with "var" being short for variable data,  is one of the main root folders found on a Linux install. This folder stores data that is frequently accessed or written by services or applications running on the system.                                                                     |
+| /root  | The /root folder is actually the home for the "root" system user. There isn't anything more to this folder other than just understanding that this is the home directory for the "root" user.                                                                                                                    |
+| /tmp   | This is a unique root directory found on a Linux install. Short for "temporary", the /tmp directory is volatile and is used to store data that is only needed to be accessed once or twice. Similar to the memory on your computer, once the computer is restarted, the contents of this folder are cleared out. |
