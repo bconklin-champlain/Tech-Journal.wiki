@@ -11,6 +11,12 @@
 | `pwd`     | print working directory                          |
 | `find`    | search for files in a directory hierarchy        |
 | `grep`    | search for patterns in a file                    |
+| `touch`     | Create file                  |
+| `mkdir`     | Create a folder              |
+| `cp`       | Copy a file or folder        |
+| `mv`        | Move a file or folder        |
+| `rm`        | Remove a file or folder      |
+| `file`      | Determine the type of a file |
 
 ***
 
