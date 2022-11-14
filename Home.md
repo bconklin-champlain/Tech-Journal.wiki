@@ -5,7 +5,7 @@
 |🚩| Reminder |
 |💡| Tip |
 |💣| Critical info |
-## Quick Links:
+## Cyber Security:
 * [📕 SYS-255 Sysadmin & Net Services I](https://github.com/tconklin-champlain/Tech-Journal/wiki/%F0%9F%93%95-SYS-255 "SYS-265")
 * [📕 SYS-265 Sysadmin & Net Services II](https://github.com/tconklin-champlain/Tech-Journal/wiki/%F0%9F%93%97-SYS-265 "SYS-265")
 * [📕 SYS-320 Automation and Scripting](https://github.com/tconklin-champlain/Tech-Journal/wiki/%F0%9F%93%97-SYS-320 "SYS-320")
