@@ -130,6 +130,7 @@ Check list
 
     1. Lastly, verify that the serial number or IMEI matches the device brought into the store.
 1. Check that the lead in the claim is all correct
+
 Check List Before Repairs:
 1. Confirm the device powers on.
 1. Front and rear cameras.
