@@ -49,3 +49,41 @@ Required before proceeding
 1. Update in ITunes by going to *Summary*
 1. Exit RepairCal
 1. Perform IPhone post testing instructions & Fill out Repair Ticket
+
+## AST2 System Configuration
+Check list
+* System Configuration is for APA / LL661 parts only.  (*UBIF users, see SKUs matrix linked below.)
+
+| Model               | Battery  | Screen |Camera|
+| ------------------- | -------- | ------ | --- |
+| iPhone 6S           | No<br>   | RC<br> |     |
+| iPhone 6S Plus      | No       | RC     |     |
+| iPhone 7            | No<br>   | RC<br> |     |
+| iPhone 7 Plus       | No<br>   | RC<br> |     |
+| iPhone 8            | No       | RC<br> |     |
+| iPhone 8 Plus       | No       | RC<br> |     |
+| iPhone X            | No\*<br> | RC     |     |
+| iPhone XR           | Yes\*    | RC     |     |
+| iPhone XS           | Yes\*    | RC<br> |     |
+| iPhone XS Max<br>   | Yes\*    | RC     |     |
+| iPhone 11           | Yes      | RC     |     |
+| iPhone 11 Pro       | Yes      | RC<br> |     |
+| iPhone 11 Pro Max   | Yes      | RC<br> |     |
+| iPhone SE (2nd gen) | Yes      | RC     |     |
+| iPhone 12           | Yes      | Yes    | Yes |
+| iPhone 12 Mini      | Yes      | Yes    | Yes |
+| iPhone 12 Pro       | Yes      | Yes    | Yes |
+| iPhone 12 Pro Max   | Yes      | Yes    | Yes |
+* [Check that the IMEI matches](https://github.com/tconklin-champlain/Tech-Journal/wiki/TECH-REPAIR#repaircal)
+
+* Find My iPhone must be disabled.
+
+* iOS Version requirements vary by model and are listed at the beginning of this document and in section: iOS Version.  For all models, beta and jailbroken versions are not supported.
+
+* The correct Sub-Status must be set on the ServiceBench Work Order (*does not apply to eTicket users):
+* In Home - Service in Process (HSP) for Remote Tech jobs
+* Carry In - Assigned to Technician (AAT) for In-Store jobs
+
+* On the repair ticket, do not update the part status to "Part Installed" until after System Configuration is complete.
+
+* The iPhone must be booted into Diagnostics Mode and on the "Waiting for support" screen before selecting System Configuration.  Accessing Diagnostics mode from iPhone Settings does not work.
