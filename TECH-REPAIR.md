@@ -50,7 +50,7 @@ Required before proceeding
 1. Exit RepairCal
 1. Perform IPhone post testing instructions & Fill out Repair Ticket
 
-## AST2 System Configuration
+## Apple Service Toolkit: System Configuration
 Check list
 * System Configuration is for APA / LL661 parts only.  (*UBIF users, see SKUs matrix linked below.)
 
@@ -79,7 +79,7 @@ Check list
 * Find My iPhone must be disabled.
 
 * iOS Version requirements vary by model and are listed at the beginning of this document and in section: iOS Version.  For all models, beta and jailbroken versions are not supported.
-
+> CHECK WITH CUSTOMER BEFORE UPDATING OS
 * The correct Sub-Status must be set on the ServiceBench Work Order (*does not apply to eTicket users):
 * In Home - Service in Process (HSP) for Remote Tech jobs
 * Carry In - Assigned to Technician (AAT) for In-Store jobs
@@ -87,3 +87,36 @@ Check list
 * On the repair ticket, do not update the part status to "Part Installed" until after System Configuration is complete.
 
 * The iPhone must be booted into Diagnostics Mode and on the "Waiting for support" screen before selecting System Configuration.  Accessing Diagnostics mode from iPhone Settings does not work.
+
+## Logging into ATS2
+1. GOTO diagnostics.apple.com
+1. Boot IPhone into Diagnostics Mode
+1. Use the Information at bottom right to get serial number and other info
+1. On AST2 Click + -> Diagnostics and Tools -> System Configuration
+
+## AST2 Setup
+1. Wait for Email
+
+### Asurion U.S. Mobility Repair Operations Guide
+
+| Client/Carrier<br>                            | Frontline Claims Phone Number | Cracked Screen                                   | Battery                     | Screen Malfunction |
+| --------------------------------------------- | ----------------------------- | ------------------------------------------------ | --------------------------- | ------------------ |
+| AT&T<br>                                      | 888-562-8662<br>              | Yes<br>                                          | Yes                         | Yes                |
+| Verizon<br>                                   | 888-881-2622<br>              | Yes                                              | No                          | No                 |
+| Cricket<br>                                   | 855-309-8342<br>              | Yes                                              | No<br>                      | No                 |
+| US Cellular<br>                               | 888-864-0428<br>              | Yes 
+| (Device Protection+ Ultimate and ACS only) | Yes (DP+ Ultimate only)<br> | No                 |
+| Tracfone (\*Straight Talk customers only)<br> | 866-598-4874<br>              | Yes                                              | No                          | No                 |
+| Samsung Premium Care                          | 866-371-9501<br>              | Yes                                              | No                          | No                 |
+
+1. Asurion Same Unit Repair Program:
+    1. Advanced Exchange (AE): Allows the customer to have a replacement device mailed to their home.
+    1. Same Unit Repair (SUR): Fixes a customer’s current device. If a device cannot be repaired in-store, then the customer can choose to move their claim to an AE. In some scenarios, the customer may need to pay a higher deductible for AE. 
+1. Is it in scope? If not suggest connecting to claims or going to http://www.phoneclaim.com/
+1. Claim Filling
+    1. The Customers Information (name, phone number, and email address).
+    1. Device IMEI: note the serial number for the device is listed above the Device IMEI section.
+    1. Lead Location, Type and Source.
+    1. Company name.
+    1. Device type: in this section, the device type may or may not be present. This won't impact a technician's ability to triage or repair the device.
+![](https://articulateusercontent.com/rise/courses/ya4jeMDODdt6krhQTgStSWNYy1g6FBy3/RNTIlyrsaT5SkoF7.jpg)
