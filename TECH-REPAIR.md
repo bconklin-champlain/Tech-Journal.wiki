@@ -131,7 +131,7 @@ Check list
     1. Lastly, verify that the serial number or IMEI matches the device brought into the store.
 1. Check that the lead in the claim is all correct
 
-Check List Before Repairs:
+## Check List Before Repairs:
 1. Confirm the device powers on.
 1. Front and rear cameras.
     1. Note: Test to see if the camera displays an image on the screen.
@@ -142,3 +142,26 @@ Check List Before Repairs:
 1. Check ALL buttons for functionality including, but not limited to, home button, volume buttons, and Power button.
 1. Check that the case is free from bulging.
 1. Check that the device is free from physical damage beyond the front screen (broken back glass, bent housing, water damage, etc).
+
+## Check List After Repairs
+1. Device powers on
+1. Full screen touch sensitivity
+1. Battery is free from physical damage/swelling
+1. Screen brightness
+1. Front and Rear cameras- Only test to see that the Camera displays an image on the screen (DO NOT take a PHOTO or VIDEO or access the Photo/Video Gallery)
+1. Microphone, Speaker and Volume buttons 
+1. Proximity sensor 
+1. Charging port
+1. Screen is flush with the frame of the device on all edges
+1. All menu operations all functional 
+1. On all Phone Models that have Touch ID/Face ID, please have the Customer test for full functionality  
+1. All buttons are functional, including but not limited to, home button, volume buttons, and Power button
+1. Front screen and back glass are free from physical damage
+( If AT&T Asurion Mobility )
+1. Wipe down the customers phone with a cloth to remove exterior dirt.
+1. Blow out all ports to clear out any debris. 
+1. Place the customers phone in the UV sanitation machine and wait for the sanitation process to complete. 
+
+## IPhone Breakdown
+![](https://articulateusercontent.com/rise/courses/ya4jeMDODdt6krhQTgStSWNYy1g6FBy3/xCpzcjgKvN_vHw6H.jpg)
+
