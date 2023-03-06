@@ -120,3 +120,24 @@ Check list
     1. Company name.
     1. Device type: in this section, the device type may or may not be present. This won't impact a technician's ability to triage or repair the device.
 ![](https://articulateusercontent.com/rise/courses/ya4jeMDODdt6krhQTgStSWNYy1g6FBy3/RNTIlyrsaT5SkoF7.jpg)
+
+## Customer Interaction
+1. Greet the customer nicley and learn their basic info like first and last name
+1. Next Steps
+    1. Go into Portal into the leads section and find the Asurion-Mobility lead associated with this customer’s claim. Use the search function to look them up by name, phone number, or claim number.
+
+    1. Then make sure that the device the customer has brought into the store matches the description on the lead. If “Device Type” isn't present, check that the description of the part reserved on the lead matches the model and color of the customer’s device.
+
+    1. Lastly, verify that the serial number or IMEI matches the device brought into the store.
+1. Check that the lead in the claim is all correct
+Check List Before Repairs:
+1. Confirm the device powers on.
+1. Front and rear cameras.
+    1. Note: Test to see if the camera displays an image on the screen.
+1. Microphone, Speaker, and Volume Buttons.
+1. Proximity sensor.
+1. Charging Port.
+1. Check the screen area and frame of the device on all edges for damage (bent, damaged bezels, or separation).
+1. Check ALL buttons for functionality including, but not limited to, home button, volume buttons, and Power button.
+1. Check that the case is free from bulging.
+1. Check that the device is free from physical damage beyond the front screen (broken back glass, bent housing, water damage, etc).
