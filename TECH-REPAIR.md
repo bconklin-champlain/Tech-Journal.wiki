@@ -1,4 +1,35 @@
 [Useful Links](https://ubreakifix.atlassian.net/servicedesk/customer/portal/6/topic/05c2a62a-3977-4d3f-9acc-28124760f762)
+# Portal Tutorial
+
+## The Top Bar
+* Store Location (This determines the notifications)
+* Trainings / Notifs / Mail / Messages
+* The page is a single webpage that constantly changes so it stays speedy
+
+# Leads Tutorial
+## The Basics
+* Create a lead when a prospective customer calls
+
+* Contact (call and email) customers when leads are created; during this contact make sure to set an appointment time, manage device and parts on the lead, and change the lead status
+
+* Contact (call or email) customers when appointment times are missed
+
+* Check-in the customer from the lead when they come into the store
+
+6R's of Troubleshooting
+
+* Restart: perform a soft or [hard restart(opens in a new tab)](https://portal.ubif.net/kbase/article/130)
+
+* Remove power: remove or disconnect the battery, then [power flush(opens in a new tab)](https://portal.ubif.net/kbase/article/131)
+
+* Reseat: [reseat the flexes(opens in a new tab)](https://portal.ubif.net/kbase/article/134) involved in the symptom
+
+* Replace: Replace any part involved in the symptom chain. Test the part using the frankenstein method.
+
+* Restore: If the issue persists, perform a [restore(opens in a new tab)](https://portal.ubif.net/kbase/article/3267). This erases the device and restores it to factory settings, and usually makes sure the device is using the most up-to-date operating system. This is the last possible step we can perform from a troubleshooting perspective and should be used as a last resort. (Exception: you may perform a restore before other troubleshooting steps if a device is sealed solely with adhesive. In these cases, we have no easy way to access the internal hardware without breaking a factory, OEM seat—and potentially breaking a factory part in the process. Seek customer permission for a restore. If the restore resolves the symptom, then we know we don't have to open the device. If the issue persists post-restore, we know we have to proceed to the hardware troubleshooting steps.)
+
+* Replace: If the symptom persists, then the motherboard or entire device needs to be replaced. The exception to this is if you can repair the motherboard at the component level.
+
 # Training
 ## Apple Training
 ### RepairCal 
