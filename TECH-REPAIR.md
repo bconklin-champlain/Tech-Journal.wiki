@@ -1,5 +1,9 @@
-[Useful Links](https://ubreakifix.atlassian.net/servicedesk/customer/portal/6/topic/05c2a62a-3977-4d3f-9acc-28124760f762)
-[Check In Guide](https://portal.ubif.net/kbase/article/8901)
+# Useful Links
+* [Useful Links](https://ubreakifix.atlassian.net/servicedesk/customer/portal/6/topic/05c2a62a-3977-4d3f-9acc-28124760f762)
+* [Check In Guide](https://portal.ubif.net/kbase/article/8901)
+* [Google T-R Code's](https://docs.google.com/spreadsheets/d/1gVtPvpKCrYkWNqPaTGRp73s5GlnT_KGPP1A1eqdwVAY/edit#gid=2116025371)
+* [Google Motherboard List](https://docs.google.com/spreadsheets/d/1z78zarBKDz5d9Rciycf5RTsoOAyZMV9ix-mcu4dr4Jc/edit#gid=466229766)
+
 # Portal Tutorial
 
 ## The Top Bar
@@ -128,6 +132,23 @@ Check list
 
 ## AST2 Setup
 1. Wait for Email
+
+# Google 
+> Notes on Pixel devices <br>
+* Never use metal pry tools to open.
+* Make sure the corners on the frame are not bent.
+* Make sure to use primer with OEM adhesive.
+* Use the available fixtures on EVERY repair.
+* Have the teardown guide open while repairing the device.
+* Below you will find the service guide for each device along with any notes/tips for the device.
+
+## Advice from expert on original Pixel and Pixel XL
+This device is front loaded, meaning you MUST remove the glass/LCD before gaining additional entrance. It is suggested to use a hot plate set at 65ºC for 5-10 minutes in combination with a suction cup tool such as the iSclack to remove the display. Be weary not to insert the pick/spudger too far under the top or bottom edges of glass to ensure it doesn't contact and crack the LCD. Performing a glass/LCD replacement only is extremely simple. Once the front is removed from the remainder of the device all that is needed is to remove and replace the adhesive using a pre-cut adhesive kit. Once open you will find a clean and uncluttered component layout. Be weary of any gray EMI tape that is present on any component you may be replacing. If the new component does not come with the tape pre-installed you must transfer it from the original to the new part. Also, the two antenna coaxial cables found on either side of the motherboard are held in place using multiple antenna channels and guides. This is to ensure the coaxial cable is not being pinched by the housing or sandwiched under any other component. Keep this in mind when re-installing them and ensure they are properly cable managed again.
+
+> The above videos show a Pixel, not Pixel XL, being taken apart, but with the exception of the size of the device and battery the only thing that differs in how they're put together is the fact that the proximity sensor is adhered to the mid chassis on the smaller Pixel. On the Pixel XL it is on the board only, meaning one does not need to be as cautious when removing the mid chassis on the Pixel XL. As such the teardown steps taken in the videos above can also be applied to the Pixel XL.
+
+
+
 
 ### Asurion U.S. Mobility Repair Operations Guide
 
