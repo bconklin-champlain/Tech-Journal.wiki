@@ -218,3 +218,6 @@ This device is front loaded, meaning you MUST remove the glass/LCD before gainin
 ## IPhone Breakdown
 ![](https://articulateusercontent.com/rise/courses/ya4jeMDODdt6krhQTgStSWNYy1g6FBy3/xCpzcjgKvN_vHw6H.jpg)
 
+---
+
+# Hands On Notes
