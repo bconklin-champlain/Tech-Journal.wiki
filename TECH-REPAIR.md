@@ -214,10 +214,6 @@ This device is front loaded, meaning you MUST remove the glass/LCD before gainin
 1. Wipe down the customers phone with a cloth to remove exterior dirt.
 1. Blow out all ports to clear out any debris. 
 1. Place the customers phone in the UV sanitation machine and wait for the sanitation process to complete. 
-
-## IPhone Breakdown
-![](https://articulateusercontent.com/rise/courses/ya4jeMDODdt6krhQTgStSWNYy1g6FBy3/xCpzcjgKvN_vHw6H.jpg)
-
 ---
 
 # Hands On Notes
