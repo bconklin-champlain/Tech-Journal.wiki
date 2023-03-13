@@ -217,3 +217,4 @@ This device is front loaded, meaning you MUST remove the glass/LCD before gainin
 ---
 
 # Hands On Notes
+If needed, the iPhone 12/12 Pro Screw Mat template can be downloaded below and printed on card stock. This is sized to fit the 160x177mm Magnetic Pad on the Product Engineering Recommended Tool List.
