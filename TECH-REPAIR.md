@@ -3,6 +3,7 @@
 * [Check In Guide](https://portal.ubif.net/kbase/article/8901)
 * [Google T-R Code's](https://docs.google.com/spreadsheets/d/1gVtPvpKCrYkWNqPaTGRp73s5GlnT_KGPP1A1eqdwVAY/edit#gid=2116025371)
 * [Google Motherboard List](https://docs.google.com/spreadsheets/d/1z78zarBKDz5d9Rciycf5RTsoOAyZMV9ix-mcu4dr4Jc/edit#gid=466229766)
+* [Google Reset](https://docs.google.com/document/d/102L4BQcB7ci78kAfD0kfrrZFDAI9c-FsBhd2Go5ENu0/edit)
 
 # Portal Tutorial
 
