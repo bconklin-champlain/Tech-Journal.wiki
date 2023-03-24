@@ -2,6 +2,7 @@
 ![troubleshoot](https://support.content.office.net/en-us/media/67de7f35-b962-4aa1-8f74-abcbc599618b.png)
 ## 2. Go to advanced options and start cmd prompt
 > ## **BE CAREFUL YOU SHOULD BE DEFAULT ADMIN, GREAT POWER GREAT RESPONSIBILITY**
+![cmd](https://cdn.discordapp.com/attachments/578082700825591811/1088846576748871861/image.png)
 ## 3. Enter `diskpart` this will start the disk partition program installed default in windows
 ## 4. Enter `list disk` look for the encrypted disk normally you will find more UNKNOWNS like HIDDEN from an encrypted disk
 ## 5. Enter `list volume` to list the disk's volume's usually the one with less info is the encrypted one.
