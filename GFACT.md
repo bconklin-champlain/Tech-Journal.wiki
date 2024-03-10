@@ -19,3 +19,5 @@
 * The CPU often is doing one task at a time, a single core processor will always process one task at a time. Modern computers with more cores can do multiple tasks according to how many cores the CPU has.
   * The more cores the more process the CPU can divide.
   * The caches are temporary and very fast storage locations for different computations sent from the CPU 
+### RAM
+* 
