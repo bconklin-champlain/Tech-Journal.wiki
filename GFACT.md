@@ -22,4 +22,5 @@
 ### RAM
 * RAM or Random Access Memory is volatile data in a computer used by programs to quickly place and remove memory from the RAM.
 * More RAM means your computer is able to compute more quickly very useful for resource intensive programs like Games and Visual Programs.
-* Motherboards have a certain specification of RAM they can handle a motherboard that has a max of DDR3 can only use that and below a DDR4 cannot be used,.   
+* Motherboards have a certain specification of RAM they can handle a motherboard that has a max of DDR3 can only use that and below a DDR4 cannot be used.
+* Not to be confused with storage, virtual memory, or page file   
