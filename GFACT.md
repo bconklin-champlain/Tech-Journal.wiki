@@ -15,6 +15,7 @@
 * Clockspeed is necessary to understand how CPU's create the illusion of multitasking
   * A Clockspeed is determined by how many instructions a CPU can complete in 1 second.
   * A CPU that completes 1 instruction in 1 second has a clockspeed of 1Hz, modern technology has CPU that can do 4GHz or 4 billion instructions per second!
+* Using Context Switching the CPU can switch back and forth between these instructions at a speed humans cannot perceive allowing for us to think computers are brilliant multitaskers when in reality they are just incomprehensibly fast! 
 * The CPU often is doing one task at a time, a single core processor will always process one task at a time. Modern computers with more cores can do multiple tasks according to how many cores the CPU has.
   * The more cores the more process the CPU can divide.
   * The caches are temporary and very fast storage locations for different computations sent from the CPU 
