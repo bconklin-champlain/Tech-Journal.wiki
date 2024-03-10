@@ -12,6 +12,9 @@
 * The CPU is divided into multiple internal parts
   * ALU: Algorithmic Logic Unit
   * 
-* The CPU often is doing one task at a time, a single core processor will always process one task at a time, thats where cores and cache come in.
-  * The more cores the more tasks the CPU can allocate around.
+* Clockspeed is necessary to understand how CPU's create the illusion of multitasking
+  * A Clockspeed is determined by how many instructions a CPU can complete in 1 second.
+  * A CPU that completes 1 instruction in 1 second has a clockspeed of 1Hz, modern technology has CPU that can do 4GHz or 4 billion instructions per second!
+* The CPU often is doing one task at a time, a single core processor will always process one task at a time. Modern computers with more cores can do multiple tasks according to how many cores the CPU has.
+  * The more cores the more process the CPU can divide.
   * The caches are temporary and very fast storage locations for different computations sent from the CPU 
