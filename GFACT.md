@@ -4,5 +4,6 @@
   * EATX, ATX, etc
   * These sizes allow for more expand-ability via slots like PCIe
 * Motherboards differ via the socket type
-  * Common types are Intel's LGA-2011 and AMD's (X,B,A)6 technology
+  * You need to make sure that your socket types match or else you will be unable to place them on the board
+  *✅LGA2011=LGA2011 // ❌LGA2011≠AM6
 * These slots communicate via buses which vary in speed depending on the motherboards quality   
