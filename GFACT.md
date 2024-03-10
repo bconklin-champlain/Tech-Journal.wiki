@@ -1,7 +1,7 @@
 ## Computer Components and Concepts:
 ### Motherboard
 * Motherboards come in different sizes
-  * EATX, ATX, etc
+  * EATX, ATX, micro-ATX, mini-ITX 
   * These sizes allow for more expand-ability via slots like PCIe
 * Motherboards differ via the socket type
   * You need to make sure that your socket types match or else you will be unable to place them on the board
