@@ -10,6 +10,7 @@
   * ✅LGA2011=LGA2011 // ❌LGA2011≠AM6
 * These slots communicate via buses which vary in speed depending on the motherboards quality   
 ### The CPU
+![](https://cdn.discordapp.com/attachments/578082700825591811/1216818698145501394/6fe2e4c5-c47f-435e-9835-65b857c83eea.png?ex=6601c5b9&is=65ef50b9&hm=92507c5204d562dff6dec3d35fbac265d2e78b3f97c1a6d2ade88d90a27efc6c&)
 * The CPU is the fastest component and considered the brain of any computer
 * The CPU is divided into multiple internal parts
   * ALU: Algorithmic Logic Unit
@@ -24,11 +25,13 @@
   * The more cores the more process the CPU can divide.
   * The caches are temporary and very fast storage locations for different computations sent from the CPU 
 ### RAM
+![](https://cdn.discordapp.com/attachments/578082700825591811/1216818698480779314/67df7e77-63de-4433-a76f-d2a4fbefb554.png?ex=6601c5b9&is=65ef50b9&hm=57457fe7aaf1b8e14f3ec4ddabbed59705db61a222fc24f666de0e9b0ade9c01&)
 * RAM or Random Access Memory is volatile data in a computer used by programs to quickly place and remove memory from the RAM.
 * More RAM means your computer is able to compute more quickly very useful for resource intensive programs like Games and Visual Programs.
 * Motherboards have a certain specification of RAM they can handle a motherboard that has a max of DDR3 can only use that and below a DDR4 cannot be used.
 * Not to be confused with storage, virtual memory, or page file
 ### Types of Storage
+![](https://cdn.discordapp.com/attachments/578082700825591811/1216818698812391624/f1667ab1-ab61-4565-95c4-e056d6916c0a.png?ex=6601c5b9&is=65ef50b9&hm=93be15087fd11ed564840975735e5a98d7e8280df2f3396a274417897436b0e2&)
 * **All storage have a listed amount that is more then it's real capacity** For example, a 4TB drive will in actuality have only 3.8TB usable 
 * Mechanical Hard Drives
   * Moving parts, higher capacity, cheaper
