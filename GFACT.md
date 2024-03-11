@@ -27,4 +27,8 @@
 * Motherboards have a certain specification of RAM they can handle a motherboard that has a max of DDR3 can only use that and below a DDR4 cannot be used.
 * Not to be confused with storage, virtual memory, or page file
 ### Types of Storage
-*
+* Mechanical Hard Drives
+  * Moving parts, higher capacity, cheaper
+  * 3.5" and 2.5" formats
+* Solid State Drive or SSD
+  * No moving parts, more expensive
