@@ -1,8 +1,10 @@
 ## Computer Components and Concepts:
 ### Motherboard
+![](https://cdn.discordapp.com/attachments/578082700825591811/1216818693280104458/564408bc-d92a-4325-9ef1-7e8250edb7df.png?ex=6601c5b7&is=65ef50b7&hm=5620706b6993db27ff877a3e547245fde453faf3e35b5158eb7ba5231bf1219c&)
 * Motherboards come in different sizes
   * EATX, ATX, micro-ATX, mini-ITX 
   * These sizes allow for more expand-ability via slots like PCIe
+![](https://cdn.discordapp.com/attachments/578082700825591811/1216818692961075260/f27e920f-dcb3-4c9b-aa9d-d81b42b8a54c.png?ex=6601c5b7&is=65ef50b7&hm=cb7e6e17cf04b8580152df0e98fc3b9ad4a81672bae33bbe729f022406a4a9d3&)
 * Motherboards differ via the socket type
   * You need to make sure that your socket types match or else you will be unable to place them on the board
   * ✅LGA2011=LGA2011 // ❌LGA2011≠AM6
