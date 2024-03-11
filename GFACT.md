@@ -11,7 +11,9 @@
 * The CPU is the fastest component and considered the brain of any computer
 * The CPU is divided into multiple internal parts
   * ALU: Algorithmic Logic Unit
-  * 
+  * CU: Control Unit
+  * AGU: Address Generation Unit
+  * MMU: Memory Management Unit 
 * Clockspeed is necessary to understand how CPU's create the illusion of multitasking
   * A Clockspeed is determined by how many instructions a CPU can complete in 1 second.
   * A CPU that completes 1 instruction in 1 second has a clockspeed of 1Hz, modern technology has CPU that can do 4GHz or 4 billion instructions per second!
