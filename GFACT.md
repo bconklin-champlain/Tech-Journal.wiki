@@ -32,3 +32,4 @@
   * 3.5" and 2.5" formats
 * Solid State Drive or SSD
   * No moving parts, more expensive
+* Buses for access are SATA, and now NvMe: Nonvolatile memory environment 
