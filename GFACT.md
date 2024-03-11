@@ -27,7 +27,7 @@
 * Motherboards have a certain specification of RAM they can handle a motherboard that has a max of DDR3 can only use that and below a DDR4 cannot be used.
 * Not to be confused with storage, virtual memory, or page file
 ### Types of Storage
-* **All storage have a listed amount like a 4TB drive will in actuality have only 3.8TB usable** 
+* **All storage have a listed amount that is more then it's usable amount, like a 4TB drive will in actuality have only 3.8TB usable** 
 * Mechanical Hard Drives
   * Moving parts, higher capacity, cheaper
   * Unreliable for long term storage, moving parts cause issue if jolted
