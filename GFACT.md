@@ -70,3 +70,22 @@
   * data transfer
   * ...etc
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1217598021890736249/wc6SCIOlF0XAAAAABJRU5ErkJggg.png?ex=66049b86&is=65f22686&hm=71d9b1b99e81d50566329951d645a4bee329f79069ab819eccc7517a5745ef18&)
+### Output Devices
+* Output devices are devices that accept data from the computer
+  * monitors
+  * printers
+  * ...etc
+* One A/V output was VGA
+  * VGA is one the oldest A/V outputs
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217599893842169958/lgAAAABJRU5ErkJggg.png?ex=66049d44&is=65f22844&hm=d20337e3ad93d576faa658fc62ed656152f61e58d15acaf13431156f9082b235&)
+* Then there is DVI
+  * A modern version of VGA but still old by modern standards
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217599894085308526/g1HPLIJVioeOgAAAABJRU5ErkJggg.png?ex=66049d44&is=65f22844&hm=2e685375e3a557a22178fa4a7f2c8b4b0eb26caadee55332331a4a8a27d6ed9e&)
+* The most used modern A/V output is HDMI
+  * like usb's they have many different sizes and versions
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217599894492020817/wGDixF63pGAZgAAAABJRU5ErkJggg.png?ex=66049d44&is=65f22844&hm=66f1fe5a392e348ee1a61832ed94662434498efe511f27091aebac7b486c7e88&)
+* After HDMI is the Display Port
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217599894760722583/iDwAAAABJRU5ErkJggg.png?ex=66049d44&is=65f22844&hm=b69dd12c66138a43b40b785ae8173413d98d25f5dc53ab368936d956b52c53ca&)
+* Finally the most current is USB-C
+  * a potential one port to rule them all, not very widespread yet
+ 
