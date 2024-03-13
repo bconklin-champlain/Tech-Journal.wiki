@@ -41,4 +41,11 @@
   * No moving parts, more expensive
 * Buses for access are SATA, and now NvMe: Nonvolatile memory environment
 ### GPU
-*
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217594222765539448/jAAAAAASUVORK5CYII.png?ex=660497fc&is=65f222fc&hm=2ce7458f36e6d00fbeb9b1a44f6664c0c33710ea3c8a505a9e04ef9843cc78d6&)
+* The graphics processing unit or GPU is a specialized hardware that is not required for a computer but is becoming more common in the modern days.
+* Dedicated memory, GB's of it that allow the computer to offload graphic intensive tasks to the GPU
+* Used to be bridged vis SLI and Crossfire but is becoming less common nowadays
+* They are not only useful for graphics in video games, but can be used in cyber security as well.
+   * Encryption breaking
+   * Password bruteforce
+   * Anything number crunch intensive
