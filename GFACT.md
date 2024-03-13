@@ -49,3 +49,11 @@
    * Encryption breaking
    * Password brute force
    * Anything number crunch intensive
+### Input Devices
+* USB : Universal Serial Bus
+  * USB A
+  * USB B
+  * USB micro A
+  * USB micro B
+  * USB mini A
+  * USB mini B
