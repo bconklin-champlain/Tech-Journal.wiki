@@ -1,4 +1,5 @@
-## Computer Components and Concepts:
+# Computer Components and Concepts:
+## Intro to Computer Hardware
 ### Motherboard
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1216818693280104458/564408bc-d92a-4325-9ef1-7e8250edb7df.png?ex=6601c5b7&is=65ef50b7&hm=5620706b6993db27ff877a3e547245fde453faf3e35b5158eb7ba5231bf1219c&)
 * Motherboards come in different sizes
@@ -196,3 +197,5 @@
   * FF D8 FF E1
 * Notice they are all hexadecimal this is because using binary would be far too long they are written in pairs because each group is a byte of data
   * 0b11111111 = 0xFF = 255
+## Logic and Data Manipulation
+### The Importance of Logic
