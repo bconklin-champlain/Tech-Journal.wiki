@@ -199,3 +199,60 @@
   * 0b11111111 = 0xFF = 255
 ## Logic and Data Manipulation
 ### The Importance of Logic
+* These logical processes may seem abstract math problems that are useless in real life but be rest assures they are extremely important to the functionality and understanding of modern security measures today within computing. 
+* "In the course of your careers you will most likely use logic to craft queries to access databases (or exploit them), to create linux commands, craft web exploits and a host of other tasks."
+### Boolean Logic
+* Boolean are always a dual state value true or false, 1 or 0.
+* There are different logic circuits that work in various ways often used in programming it is a common hurdle and issue for those who do not fully understand it.
+* Truth tables are usually used to show all possible outcomes from inputs to that gate
+  * We will be seeing these a lot so it is best to get comfortable now, the one below is unfilled since we have not learned AND gates yet.
+
+A | B | A AND B
+-- | -- | --
+0 | 0 |  
+0 | 1 |  
+1 | 0 |  
+1 | 1 |  
+
+### Logical AND
+* AND checks if both inputs are true then the output is true if the input is false then the output is false
+  * Below is a logical string you could see in computing the function dostuff() will not run
+
+```
+string1 = "demo"
+string2 = "demo"
+int1 = 42
+int2 = 33
+
+if (string1 == string2 && int1 == int2):
+  dostuff()
+```
+
+A | B | A AND B
+-- | -- | --
+0 | 0 |  0
+0 | 1 |  0
+1 | 0 |  0
+1 | 1 |  1
+
+### Logical OR
+* OR logic gates check if one of the inputs is true if it is then the output is true
+  * Below is a logical string you could see in computing the function dostuff() will run
+* The OR is a connective known as a disjunction
+
+```
+string1 = "demo"
+string2 = "demo"
+int1 = 42
+int2 = 33
+
+if (string1 == string2 && int1 == int2):
+  dostuff()
+```
+
+A | B | A AND B
+-- | -- | --
+0 | 0 | 0 
+0 | 1 | 1 
+1 | 0 | 1 
+1 | 1 | 1 
