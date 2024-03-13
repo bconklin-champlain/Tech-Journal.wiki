@@ -113,7 +113,7 @@
   * PCI-E power connector some require 6 some require 8
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1217603760625291324/image.png?ex=6604a0de&is=65f22bde&hm=ef14c7dc4d2b3dad0c42a52a5685f813ccc293f8e74e500ff37e22838ddc2fed&)
 ## Data Storage and Representation:
-## Bits and Bytes
+### Bits and Bytes
 ![](https://iaprofessionals.nl/wp-content/uploads/2017/01/Byte-Nibble-bit.jpg)
 * All data is a computer is made of bits those bits are booleans either a 1 or a 0
   * 1 byte is 8 bits.
@@ -121,7 +121,7 @@
   * 1 megabyte (MB) is 1000 kilobytes.
   * 1 gigabyte (GB) is 1000 megabytes.
   * 1 terabyte (TB) is 1000 gigabytes.
-    * also half a byte is a nybble
+    * also half a byte is a nibble or nybble
 * The problem comes in that a Kilo is a 1000 not 1024
 * The IEC introduced a new denotation
   * 1 byte is 8 bits.
@@ -129,4 +129,11 @@
   * 1 mebibyte (MiB) is 1024 kibibytes.
   * 1 gibibyte (GiB) is 1024 mebibytes.
   * 1 tebibyte (TiB) is 1024 gibibytes.
-
+### Alternate Number Bases
+* Humanity counts in base10 0-9 then when we want to go above that we use two digits and so on
+  * this is Denary
+* Computers often will use base2 and base6 or binary and hexadecimal
+  * You can tell the difference between their use by the notation
+* 10 in denary is not the same as it is in binary or hexadecimal so how do we tell them apart?
+  * 0d10 is denary, 0b10 is binary, and 0x10 is hexadecimal 
+  
