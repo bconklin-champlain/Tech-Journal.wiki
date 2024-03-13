@@ -50,6 +50,7 @@
    * Password brute force
    * Anything number crunch intensive
 ### Input Devices
+![](https://media.discordapp.net/attachments/578082700825591811/1217597345672462346/z1i4AAAAASUVORK5CYII.png?ex=66049ae5&is=65f225e5&hm=d63dd08d161cfb71b9ea102d4f9690ae00f79043aff84302e1e0ed06ab66d2b9&=&format=webp&quality=lossless)
 * USB : Universal Serial Bus
   * USB A
   * USB B
@@ -57,3 +58,9 @@
   * USB micro B
   * USB mini A
   * USB mini B
+* As well as type there are various USB speeds
+  * USB 1 - Transfer Speed: 1.5 Mbit/s
+  * USB 2 - Transfer Speed: 480 Mbit/s
+  * USB 3 - Transfer Speed: 4.8 Gbit/s (You can usually tell if a port is USB 3 compatible because the port will be coloured blue)
+  * USB 3.1 - Transfer Speed: 10 Gbit/s (You can usually tell if a port is USB 3.1 compatible because the port will be coloured teal)
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217597346108411945/tn9P2PN3IHvWLERAAAAAElFTkSuQmCC.png?ex=66049ae5&is=65f225e5&hm=b80fc81860b259898dc1cb5841991beec5fea1015b1c70e81ac4fdb4ab12be75&)
