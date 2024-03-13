@@ -148,15 +148,21 @@
   * 2^6 = 64
   * 2^7 = 128
   * 2^8 = 256
+
 512 | 256 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
 
-<!--EndFragment-->
-</body>
-</html>
 ### Hexadecimal
 * Counting in hexadecimal is the same process as counting in denary and binary
 * The issue is hexadecimal used letters.
-  * 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
+* 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
+  * 16^0 = 1
+  * 16^1 = 16
+  * 16^2 = 256
+  * 16^3 = 4096
+  * 16^4 = 65536
 
+65536 | 4096 | 256 | 16 | 1
+-- | -- | -- | -- | --
+0 | 0 | 0 | 0 | 0
