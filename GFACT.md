@@ -166,3 +166,18 @@
 65536 | 4096 | 256 | 16 | 1
 -- | -- | -- | -- | --
 0 | 0 | 0 | 0 | 0
+### ASCII
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217610235410386964/Dri0o2oIXKdAAAAAElFTkSuQmCC.png?ex=6604a6e6&is=65f231e6&hm=b62d5afa43fdde981295114eb1aa2f3ac503fb7df4115398009ecb1456a25c2b&)
+* ASCII is a standard to represent text
+* The original ACII was 7bits wide but in modern day we use Extended ASCII which support 255 characters
+* 255 is not enough for the whole world of alphabets though so another solution was UNICODE which supported languages outside the usual latin alphabet.
+* UNICODE took up more data though since the cyrillic, chinese and other languages cannot be confines to 255 characters.
+### Encoding
+* Encoding is what allows us to convert formats such as binary to ASCII or hexadecimal to UNICODE
+* A basic example, here a message is encoded into ASCII due to a constraint only allowing those characters through. Afterwards being easily decoded back into its original entry.
+  * `echo -e '\x254 Hey folks how goes`
+  * `echo -e '\x254 Hey folks how goes' | base64`
+  * `echo -e "JTQgSGV5IGZvbGtzIGhvdyBnb2VzCg==" | base64 -d`
+### Automatically Decoding Encoding
+* Various tools are out there for automatic decryption like ***Ciphey*** or ***Cyber Chef Magic***
+* In the example we use Ciphey from a docker container
