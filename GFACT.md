@@ -112,3 +112,4 @@
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1217603401760641155/IAAAAASUVORK5CYII.png?ex=6604a088&is=65f22b88&hm=38c880b4ef96491bbde1a8d0f34b722cbedbe2a2fa488fb8d755803a4bba4e4b&)
   * PCI-E power connector some require 6 some require 8
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1217603760625291324/image.png?ex=6604a0de&is=65f22bde&hm=ef14c7dc4d2b3dad0c42a52a5685f813ccc293f8e74e500ff37e22838ddc2fed&)
+## Data Storage and Representation
