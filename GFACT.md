@@ -181,3 +181,5 @@
 ### Automatically Decoding Encoding
 * Various tools are out there for automatic decryption like ***Ciphey*** or ***Cyber Chef Magic***
 * In the example we use Ciphey from a docker container
+   * Excellent use case is decoding basic ciphers when they get heavily layered one on top of the other
+* Encoding is not used for security it allows for transforming data and obscurity
