@@ -136,4 +136,27 @@
   * You can tell the difference between their use by the notation
 * 10 in denary is not the same as it is in binary or hexadecimal so how do we tell them apart?
   * 0d10 is denary, 0b10 is binary, and 0x10 is hexadecimal 
-  
+### Binary
+* Binary is a lower level storage in computers
+* counting in binary is similar to denary using the base and exponent
+  * 2^0 = 1 (Remember, it's the rules: anything to the power of 0 is 1.)
+  * 2^1 = 2 (Again, anything to the power of 1 is itself!)
+  * 2^2 = 4 (2 x 2 = 4, no this isn't primary school...)
+  * 2^3 = 8 (2 x 2 x 2 = 8)
+  * 2^4 = 16 (2 x 2 x 2 x 2 = 16)
+  * 2^5 = 32 (I'm not writing it out anymore, it's starting to get very long!)
+  * 2^6 = 64
+  * 2^7 = 128
+  * 2^8 = 256
+512 | 256 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+<!--EndFragment-->
+</body>
+</html>
+### Hexadecimal
+* Counting in hexadecimal is the same process as counting in denary and binary
+* The issue is hexadecimal used letters.
+  * 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
+
