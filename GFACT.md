@@ -58,9 +58,15 @@
   * USB micro B
   * USB mini A
   * USB mini B
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217597346108411945/tn9P2PN3IHvWLERAAAAAElFTkSuQmCC.png?ex=66049ae5&is=65f225e5&hm=b80fc81860b259898dc1cb5841991beec5fea1015b1c70e81ac4fdb4ab12be75&)
 * As well as type there are various USB speeds
   * USB 1 - Transfer Speed: 1.5 Mbit/s
   * USB 2 - Transfer Speed: 480 Mbit/s
   * USB 3 - Transfer Speed: 4.8 Gbit/s (You can usually tell if a port is USB 3 compatible because the port will be coloured blue)
   * USB 3.1 - Transfer Speed: 10 Gbit/s (You can usually tell if a port is USB 3.1 compatible because the port will be coloured teal)
-![](https://cdn.discordapp.com/attachments/578082700825591811/1217597346108411945/tn9P2PN3IHvWLERAAAAAElFTkSuQmCC.png?ex=66049ae5&is=65f225e5&hm=b80fc81860b259898dc1cb5841991beec5fea1015b1c70e81ac4fdb4ab12be75&)
+* Some old peripherals still use PS/2 ports
+* The focus on the progression of input devices was to create one cable that can be used for multiple purposes
+  * power
+  * data transfer
+  * ...etc
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217598021890736249/wc6SCIOlF0XAAAAABJRU5ErkJggg.png?ex=66049b86&is=65f22686&hm=71d9b1b99e81d50566329951d645a4bee329f79069ab819eccc7517a5745ef18&)
