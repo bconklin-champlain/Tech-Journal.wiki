@@ -95,3 +95,20 @@
   * Rarely some people even use mineral oil submerging to cool a computer
 * Heatsinks are usually large blocks with many metal plates that distribute the heat from the piece of hardware.
 * There are microscopic imperfections if you were just to put the heatsink attached to the part so we use **thermal paste** to bind them together for better heat transfer.
+### PSU
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217603297792360570/B9u7Cm0wh4RaAAAAAElFTkSuQmCC.png?ex=6604a070&is=65f22b70&hm=138429205f0f637b234e4b9f7873b82da1784791b74ce80801dbf222859c5b27&)
+* The power supply unit(s) main job is to deliver the correct power to the correct parts.
+* Most if not all PSU's you'd buy have a fan built in.
+* They come with a wattage number for example 1200 Watts. You need to add up all your parts power consumption together and make sure it is below the margin on the PSU.
+* Highly unlikely but you could find a situation where the 30Amps that comes out of your home wall is not enough power for the computer.
+* The PSU uses various power connectors (below)
+* Pin peripheral connector
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217603400984694894/DifwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4f7YUqV6SALYAAAAAElFTkSuQmCC.png?ex=6604a088&is=65f22b88&hm=71a1715d023f3a7d73a9adf8805c9e07e78ca782a4dfb718866956309544f261&)
+* SATA power connector
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217603401211445428/hCYKx08uji1cERjmu3TmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACeiv8BbPYdGjFfWhwAAAAASUVORK5CYII.png?ex=6604a088&is=65f22b88&hm=800788a2e45be3bf06821eb617bc6fc049ebdfe134bae6596a665e9912e0623c&)
+* Main ATX some require 20 some require 24 pins
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217603401467170979/4foKSqhm3KOpYAAAAASUVORK5CYII.png?ex=6604a088&is=65f22b88&hm=04ad33712f433661e331748f31ee771a0a11c5f2ad24727b3ed032d7fa3415c0&)
+* 12V connector some require 4 some require 8
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217603401760641155/IAAAAASUVORK5CYII.png?ex=6604a088&is=65f22b88&hm=38c880b4ef96491bbde1a8d0f34b722cbedbe2a2fa488fb8d755803a4bba4e4b&)
+* PCI-E power connector some require 6 some require 8
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217603760625291324/image.png?ex=6604a0de&is=65f22bde&hm=ef14c7dc4d2b3dad0c42a52a5685f813ccc293f8e74e500ff37e22838ddc2fed&)
