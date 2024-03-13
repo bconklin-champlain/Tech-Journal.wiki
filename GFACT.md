@@ -88,4 +88,10 @@
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1217599894760722583/iDwAAAABJRU5ErkJggg.png?ex=66049d44&is=65f22844&hm=b69dd12c66138a43b40b785ae8173413d98d25f5dc53ab368936d956b52c53ca&)
 * Finally the most current is USB-C
   * a potential one port to rule them all, not very widespread yet
- 
+### Heat Sinks
+![](https://cdn.discordapp.com/attachments/578082700825591811/1217601407008505952/B1awVwKUVtqiAAAAAElFTkSuQmCC.png?ex=66049ead&is=65f229ad&hm=1b9d89d6722bea6e70ac16bab49e3a764282340a911b0a3cbb0b9aabf20d06f1&)
+* Heat sinks are cooling mechanisms used on various parts of the hardware to be able to use them more aggressively.
+* All computers use fans while some others use certain water cooling setups to cool parts.
+  * Rarely some people even use mineral oil submerging to cool a computer
+* Heatsinks are usually large blocks with many metal plates that distribute the heat from the piece of hardware.
+* There are microscopic imperfections if you were just to put the heatsink attached to the part so we use **thermal paste** to bind them together for better heat transfer.
