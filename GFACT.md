@@ -115,4 +115,18 @@
 ## Data Storage and Representation:
 ## Bits and Bytes
 ![](https://iaprofessionals.nl/wp-content/uploads/2017/01/Byte-Nibble-bit.jpg)
-* 
+* All data is a computer is made of bits those bits are booleans either a 1 or a 0
+  * 1 byte is 8 bits.
+  * 1 kilobyte (kB) is 1000 bytes.
+  * 1 megabyte (MB) is 1000 kilobytes.
+  * 1 gigabyte (GB) is 1000 megabytes.
+  * 1 terabyte (TB) is 1000 gigabytes.
+    * also half a byte is a nybble
+* The problem comes in that a Kilo is a 1000 not 1024
+* The IEC introduced a new denotation
+  * 1 byte is 8 bits.
+  * 1 kibibyte (KiB) is 1024 bytes.
+  * 1 mebibyte (MiB) is 1024 kibibytes.
+  * 1 gibibyte (GiB) is 1024 mebibytes.
+  * 1 tebibyte (TiB) is 1024 gibibytes.
+
