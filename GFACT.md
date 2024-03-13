@@ -183,3 +183,16 @@
 * In the example we use Ciphey from a docker container
    * Excellent use case is decoding basic ciphers when they get heavily layered one on top of the other
 * Encoding is not used for security it allows for transforming data and obscurity
+### File Headers
+* Most people when they want to know what file type is, is to look at the file extension like .txt or .mp3 so on so forth.
+* Most files have a file headers otherwise known as magic numbers
+* Here is an example for a zip file
+  *  50 4B 03 04 (for a normal zip archive)
+  *  50 4B 05 06 (for an empty zip archive)
+  *  50 4B 07 08 (for a spanned zip archive)
+* Another for a jpg file
+  * FF D8 FF DB
+  * FF D8 FF E0
+  * FF D8 FF E1
+* Notice they are all hexadecimal this is because using binary would be far too long they are written in pairs because each group is a byte of data
+  * 0b11111111 = 0xFF = 255
