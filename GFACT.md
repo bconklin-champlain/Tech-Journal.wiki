@@ -18,9 +18,9 @@
   * CU: Control Unit
   * AGU: Address Generation Unit
   * MMU: Memory Management Unit 
-* Clockspeed is necessary to understand how CPU's create the illusion of multitasking
-  * A Clockspeed is determined by how many instructions a CPU can complete in 1 second.
-  * A CPU that completes 1 instruction in 1 second has a clockspeed of 1Hz, modern technology has CPU that can do 4GHz or 4 billion instructions per second!
+* Clock speed is necessary to understand how CPU's create the illusion of multitasking
+  * A Clock speed is determined by how many instructions a CPU can complete in 1 second.
+  * A CPU that completes 1 instruction in 1 second has a clock speed of 1Hz, modern technology has CPU that can do 4GHz or 4 billion instructions per second!
 * Using Context Switching the CPU can switch back and forth between these instructions at a speed humans cannot perceive allowing for us to think computers are brilliant multitaskers when in reality they are just incomprehensibly fast! 
 * The CPU often is doing one task at a time, a single core processor will always process one task at a time. Modern computers with more cores can do multiple tasks according to how many cores the CPU has.
   * The more cores the more process the CPU can divide.
@@ -63,8 +63,8 @@
 * As well as type there are various USB speeds
   * USB 1 - Transfer Speed: 1.5 Mbit/s
   * USB 2 - Transfer Speed: 480 Mbit/s
-  * USB 3 - Transfer Speed: 4.8 Gbit/s (You can usually tell if a port is USB 3 compatible because the port will be coloured blue)
-  * USB 3.1 - Transfer Speed: 10 Gbit/s (You can usually tell if a port is USB 3.1 compatible because the port will be coloured teal)
+  * USB 3 - Transfer Speed: 4.8 Gbit/s (You can usually tell if a port is USB 3 compatible because the port will be colored blue)
+  * USB 3.1 - Transfer Speed: 10 Gbit/s (You can usually tell if a port is USB 3.1 compatible because the port will be colored teal)
 * Some old peripherals still use PS/2 ports
 * The focus on the progression of input devices was to create one cable that can be used for multiple purposes
   * power
@@ -116,7 +116,7 @@
 ## Data Storage and Representation:
 ### Bits and Bytes
 ![](https://iaprofessionals.nl/wp-content/uploads/2017/01/Byte-Nibble-bit.jpg)
-* All data is a computer is made of bits those bits are booleans either a 1 or a 0
+* All data is a computer is made of bits those bits are Booleans either a 1 or a 0
   * 1 byte is 8 bits.
   * 1 kilobyte (kB) is 1000 bytes.
   * 1 megabyte (MB) is 1000 kilobytes.
@@ -171,8 +171,8 @@
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1217610235410386964/Dri0o2oIXKdAAAAAElFTkSuQmCC.png?ex=6604a6e6&is=65f231e6&hm=b62d5afa43fdde981295114eb1aa2f3ac503fb7df4115398009ecb1456a25c2b&)
 * ASCII is a standard to represent text
 * The original ACII was 7bits wide but in modern day we use Extended ASCII which support 255 characters
-* 255 is not enough for the whole world of alphabets though so another solution was UNICODE which supported languages outside the usual latin alphabet.
-* UNICODE took up more data though since the cyrillic, chinese and other languages cannot be confines to 255 characters.
+* 255 is not enough for the whole world of alphabets though so another solution was UNICODE which supported languages outside the usual Latin alphabet.
+* UNICODE took up more data though since the Cyrillic, Chinese and other languages cannot be confines to 255 characters.
 ### Encoding
 * Encoding is what allows us to convert formats such as binary to ASCII or hexadecimal to UNICODE
 * A basic example, here a message is encoded into ASCII due to a constraint only allowing those characters through. Afterwards being easily decoded back into its original entry.
@@ -200,7 +200,7 @@
 ## Logic and Data Manipulation
 ### The Importance of Logic
 * These logical processes may seem abstract math problems that are useless in real life but be rest assures they are extremely important to the functionality and understanding of modern security measures today within computing. 
-* "In the course of your careers you will most likely use logic to craft queries to access databases (or exploit them), to create linux commands, craft web exploits and a host of other tasks."
+* "In the course of your careers you will most likely use logic to craft queries to access databases (or exploit them), to create Linux commands, craft web exploits and a host of other tasks."
 ### Boolean Logic
 * Boolean are always a dual state value true or false, 1 or 0.
 * There are different logic circuits that work in various ways often used in programming it is a common hurdle and issue for those who do not fully understand it.
@@ -256,3 +256,86 @@ A | B | A AND B
 0 | 1 | 1 
 1 | 0 | 1 
 1 | 1 | 1 
+
+### Logical NOT
+* The logical NOT gate is odd because it only takes one input, it inverts its input so 1 becomes 0 and true becomes false
+  * The NOT is shown as `!`
+  * Below is an example
+* The NOT is a connective known as a negation
+```
+string1 = "demo"
+string2 = "demo"
+
+if !(string1 == string2):
+  dostuff()
+```
+
+### Logical NAND
+* The NAND gate is a AND circuit followed by a NOT circuit so just invert your AND gate output
+  * Below is an example due to the nature of a NAND gate even though normally this function would not run due to the AND output being false since its a NOT AND it becomes the inverse so it becomes true.
+* The NAND is a type of connective called a alternative denial
+
+```
+string1 = "demo"
+string2 = "demo"
+int1 = 42
+int2 = 33
+
+if (string1 == string2 && int1 == int2):
+  dostuff()
+```
+
+### Logical NOR
+* The NOR logic gate is similar to NAND it is an OR output inverted
+* A NOR logical gate is a connective also known as a joint denial
+
+### Logical XOR
+* The XOR gate stands for Exclusive OR it will only check one side if it is true not both
+  * XOR does not like both inputs being true and will output false
+* This is not used in conditionals often but it is used ALOT in cryptography
+* The XOR is a connective known as a exclusive disjunction 
+
+A | B | A AND B
+-- | -- | --
+0 | 0 | 0 
+0 | 1 | 1 
+1 | 0 | 1 
+1 | 1 | 0 
+
+### Encryption with XOR
+* XOR is a key part of encryption but is not its entirety
+  * Below is an example
+* First we make a function to XOR two strings
+```
+def sxor(s1,s2):
+  return ''.join(chr(ord(a) ^ ord(b)) for a,b in zip(s1,s2))
+```
+* Now we populate the plaintext, then the key and then encrypt
+```
+plaintext="Hey how goes?"
+key="adhnawdagjswb" # Note the key is equal in length to the plaintext.
+ciphertext=sxor(plaintext,key)
+```
+* Now printing them as binary values
+```
+bin(int.from_bytes(plaintext.encode(),'big'))
+bin(int.from_bytes(key.encode(),'big'))
+bin(int.from_bytes(ciphertext.encode(),'big'))
+```
+* Producing in order
+```
+0b100100001100101011110010010000001101000011011111
+11001000000110011101101111011001010111001100111111
+
+--
+
+0b110000101100100011010000110111001100001011101110
+11001000110000101100111011010100111001101110111011
+00010
+
+--
+
+0b0101001000000010001000101001110000010010001
+10000001001101000001000000000000010100010110000001
+0001011101
+```
