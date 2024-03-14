@@ -339,3 +339,12 @@ bin(int.from_bytes(ciphertext.encode(),'big'))
 10000001001101000001000000000000010100010110000001
 0001011101
 ```
+* XORing the plaintext against the secret text we get a cipher ENCRYPT
+* XORing the ciphertext against the secret we get the plaintext DECRYPT
+* XORing the ciphertext against the plaintext we get the key!
+* This process follows for each character in the string
+
+### The Language of Logic
+* Tautology is the assertion that a formula is always true no matter what
+* Contradiction is the opposite of a Tautology all outputs are false
+* Contingency is anything that is not either of the above
