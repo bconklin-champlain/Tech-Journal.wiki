@@ -437,3 +437,7 @@ bin(int.from_bytes(ciphertext.encode(),'big'))
   * Type 1 - The hypervisor otherwise known as bare metal is right on top of the hardware regardless of OS
   * Type 2 - The most common used when making home labs, the hypervisor is similar to an application running virtual machines on top of itself
 * A fundamental of modern computing ever since its implementation 
+### Uses of Virtualization
+* Most cloud structures are run off Type 1 hypervisor
+* Allows security professionals to separate their computer from a dangerous virtual machine that has been infected by certain malware
+* Used by programmer to test their program on different OS'
