@@ -399,3 +399,29 @@ bin(int.from_bytes(ciphertext.encode(),'big'))
   * Think AWS elastic beanstalk, Heroku, Symfony Cloud
 ### What you get to manage
 ![](https://cdn.discordapp.com/attachments/578082700825591811/1218022945591394384/PNFa2gAAAABJRU5ErkJggg.png?ex=66062744&is=65f3b244&hm=905aa104650d8c67dcd2e261e23451a568360e6d7e7e1d3937004ce1b0d0d350&)
+## Operating Systems
+### Windows
+![](https://cdn.discordapp.com/attachments/578082700825591811/1218023478880632843/Z.png?ex=660627c3&is=65f3b2c3&hm=3552496cf013f9e317dade0a6802c979a9072fbc64c1e2abc249ffef1e5c7020&)
+### Linux
+![](https://cdn.discordapp.com/attachments/578082700825591811/1218023493380214784/FmHQZsmocdR2P4yA1ZzknPtVT7SLM1tXDWahsLRpqzKWJToBJiMkB5sOD2pMXGhlQ7wMDnIY4lWbzj4NzdIhi5wvhCqfhV41muy1kpFv4f0o5qzfEBm8cAAAAAElFTkSuQmCC.png?ex=660627c6&is=65f3b2c6&hm=b0049b7182b7e9a764b66421f53d979b78e8b2a25c491a068d4bcfed7137ecd6&)
+### MacOS
+![](https://cdn.discordapp.com/attachments/578082700825591811/1218023510312616059/7LwAAABh0RVh0VGh1bWI6OkltYWdlOjpoZWlnaHQANTAwN8UAPAAAABd0RVh0VGh1bWI6OkltYWdlOjpXaWR0aAA4MDDjscDiAAAAGXRFWHRUaHVtYjo6TWltZXR5cGUAaW1hZ2UvcG5nP7JWTgAAABd0RVh0VGh1bWI6Ok1UaW1lADEyNTE3ODk0Mjmt6m22AAAAEXRFWHRUaHVtYjo6U2l6ZQAzNDBLQqetqMoAAABEdEVYdFRodW1iOjpVUkkAZmlsZTovLy9tbnQvdXBsb2FkNi93aWtpcGVkaWEvZW4vYy9jMC9MZW9wYXJkX0Rlc2t0b3AucG5nQ1WsaAAAAABJRU5ErkJggg.png?ex=660627ca&is=65f3b2ca&hm=41d91fc2fcdd652799b239183480cc049d50a10298eda03972bfb5f30851ddb8&)
+### The Kernel
+* The Kernel is the first part to be loaded on the computer in a OS
+  * It is responsible for loading new programs, access to hardware's shared resources and IO of peripherals 
+![](https://cdn.discordapp.com/attachments/578082700825591811/1218024076506042459/wdtXHdh5MAGwAAAABJRU5ErkJggg.png?ex=66062851&is=65f3b351&hm=a35307b9e5f72f20b243f699d0d0b1bd533ff692ebdb1360fee4178d6f6c7f62&)
+### The Process
+* A series of steps or actions to achieve a particular end similar in computers the computer will load the code in a program like chrome and then will create a process that contains the needed info for execution by the processor
+### Interrupts
+* A Interrupt is a signal that is sent to the CPU which alerts the CPU to a task that needs immediate attention
+  * Hardware interrupt
+    * When you plug in a mouse or keyboard and the computer has a new IO it will send an interrupt
+  * Software interrupt
+    * A program may generate a interrupt lets say when opening a file and the kernel needs to be consulted before it occurs
+  * Interrupts are automated via API in most software applications
+### Bootloader
+* A bootloader is loaded by the BIOS when the computer first turns on, It is a set of instructions to help the BIOS load the designated OS.
+  * It is usually installed at the same time as the OS and is loaded from a known place on the hard drive by the BIOS
+### BIOS and UEFI
+* The BIOS or basic input output system, is a program stored on the motherboard itself, when a computer is turned on the bios is the first program that is loaded and initialized
+  * UEFI or unified extensible firmware interface is the most used successor to BIOS tough the term BIOS is actually more used like an umbrella term since the two are so similar.
