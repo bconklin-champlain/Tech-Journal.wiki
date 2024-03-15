@@ -369,4 +369,33 @@ bin(int.from_bytes(ciphertext.encode(),'big'))
   * How can a computer tell a file that has been written to multiple clusters know which part is what file?
      * If next cluster after the first one was written is empty it will go their
      * If the next one is occupied then the rest of the cluster is put somewhere the room and that locations address is added to the end of the first cluster
-
+### FAT32 & exFAT
+* FAT32 file system was originally released with Windows95, It uses a ***file allocation table*** to map each cluster which is where FAT comes from.
+  * It doesn't support file permissions which is actually perfect for USB drives but this has changed since the implementation of exFAT
+* exFAT is the new USB standard file system based on FAT32, it supports windows mac and linux, file size limit is so large it is no longer an issue.
+### NTFS
+* New technology file system is the file system used by windows, it has file permission support, encryption support and shadow copies (backups of files), it also has an immensely large file size limit to the point it doesn't matter. 
+  * Issues arrive when connected a NTFS drive to mac it cannot be written to just read and on linux it is labeled "experimental" 
+### EXT3 and EXT4
+* This file system the extended file system 3 introduced in 2001 it supports file permissions and encryption but no shadow copies.
+  * This file system is known as a journal. This can help to recover the disk in case of a corruption caused by jostles
+* EXT4 is the modernized version of EXT3 it is the one you will be using on linux same file system features as before as well lacking the shadow copy feature akin to Microsoft. 
+### HFS+ & APFS
+* Hierarchical file system plus was the file system mac and apple used before the recent improved format. Only compatible with mac as its a proprietary file system from Apple.
+* APFS has been recently released by apple known as the apple file system, it supports permissions, encryption and duplicate files can be stored without taking up space, with one file copy saving changes as a delta the before and after of a file being edited.
+  * It is modern designed for resilience and security and now is the default on mac systems.
+## Cloud Computing:
+###  SaaS, IaaS, PaaS
+* Software as a service SaaS
+  * You get software they deal with hardware, managing the system, deploying and configuring updates
+    * Think SalesForce, ZenDesk and Slack
+* Infrastructure as a service
+  * Think AWS EC2 as a great example
+  * You are buying someone hosting the hardware, like renting the foundation of a home it allows you to build what you need with a great base.
+    * Very flexible allowing cost saving measures but need a expert to get everything you need without running the risk of asking for too much.
+* Platform as a service
+  * You are buying application and service delivery, sensible defaults
+  * This allows you to buy a server without having to set up all the services and security like mySQL and properly securing it. 
+  * Think AWS elastic beanstalk, Heroku, Symfony Cloud
+### What you get to manage
+![](https://cdn.discordapp.com/attachments/578082700825591811/1218022945591394384/PNFa2gAAAABJRU5ErkJggg.png?ex=66062744&is=65f3b244&hm=905aa104650d8c67dcd2e261e23451a568360e6d7e7e1d3937004ce1b0d0d350&)
