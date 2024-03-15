@@ -348,3 +348,25 @@ bin(int.from_bytes(ciphertext.encode(),'big'))
 * Tautology is the assertion that a formula is always true no matter what
 * Contradiction is the opposite of a Tautology all outputs are false
 * Contingency is anything that is not either of the above
+## Storing Data and Files:
+### File Systems
+> Think a cake!
+* File System
+  * Volume
+    * Partition
+      * Disk
+* A cluster is the smallest section of the disk that can be used to store a file
+  * If you have a file system of 32kb and save a file that is 64kb then the file will spread over two clusters.
+  * When you store a file smaller then the size of the cluster you cannot use the unused storage
+    * This unused space is called **slack space**
+* Every file has at least two pieces of info 
+  * Data on the file
+  * Metadata
+* Metadata is data that describes other data
+* Metadata is stored in a index when a file is deleted the index entry is removed, but not its content as of yet.
+  * This is why some data can be restored even if it gets deleted off a computer
+* Multiple Clusters
+  * How can a computer tell a file that has been written to multiple clusters know which part is what file?
+     * If next cluster after the first one was written is empty it will go their
+     * If the next one is occupied then the rest of the cluster is put somewhere the room and that locations address is added to the end of the first cluster
+
