@@ -425,3 +425,10 @@ bin(int.from_bytes(ciphertext.encode(),'big'))
 ### BIOS and UEFI
 * The BIOS or basic input output system, is a program stored on the motherboard itself, when a computer is turned on the bios is the first program that is loaded and initialized
   * UEFI or unified extensible firmware interface is the most used successor to BIOS tough the term BIOS is actually more used like an umbrella term since the two are so similar.
+## Virtualization
+* What is Virtualization?
+  * Where we create a virtual computer or machine that acts as a separate computer when in reality it is just software.
+* Host Operating System
+  * The system that RUNS the virtualization
+* Guest Operating System
+  * The system that runs INSIDE the virtual machine
