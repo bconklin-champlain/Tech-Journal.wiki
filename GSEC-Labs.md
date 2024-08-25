@@ -30,3 +30,10 @@ Example Output of Tcpdump
 | 10.130.8.2                                       | Destination IP address                       |
 | 53                                               | Destination port                             |
 | 44934+ [1au] PTR? 94.8.130.10.in-addr.arpa. (53) | Domain Name System (DNS) payload information |
+
+Finding the first TCP/IP dump
+_he first time tcpdump sees a TCP `conversation', it prints the sequence number  from  the
+       packet.   On subsequent packets of the conversation, the difference between the current packet's sequence number and this initial
+       sequence number is printed.  This means that sequence numbers after the first can be interpreted as relative  byte  positions  in
+       the conversation's data stream (with the first data byte each direction being `1').  `-S' will override this feature, causing the
+       original sequence numbers to be output._
