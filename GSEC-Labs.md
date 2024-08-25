@@ -15,3 +15,17 @@ Common Commands for Tcpdump
 | -v                     | Display verbose output                                                                                                      |
 | -#                     | Display line/packet number                                                                                                  |
 | expression             | Specify a Berkeley Packet Filter (BPF) statement to filter traffic.                                                         |
+
+Example Output of Tcpdump
+`1 21:23:57.196268 IP 10.130.8.94.57810 > 10.130.8.2.53: 44934+ [1au] PTR? 94.8.130.10.in-addr.arpa. (53)`
+| Example Field Output                             | Description                                  |
+|--------------------------------------------------|----------------------------------------------|
+| 1                                                | Line/Packet number                           |
+| 21:23:57.196268                                  | Timestamp                                    |
+| IP                                               | Layer 3 protocol                             |
+| 10.130.8.94                                      | Source IP address                            |
+| 57810                                            | Source port                                  |
+| >                                                | Directionality indicator                     |
+| 10.130.8.2                                       | Destination IP address                       |
+| 53                                               | Destination port                             |
+| 44934+ [1au] PTR? 94.8.130.10.in-addr.arpa. (53) | Domain Name System (DNS) payload information |
